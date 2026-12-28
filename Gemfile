@@ -15,5 +15,5 @@ group :development do
   gem "rubocop-packaging", "~> 0.6.0"
   gem "rubocop-performance", "~> 1.27"
   gem "rubocop-rake", "~> 0.7.1"
-  gem "simplecov", "~> 1.3.0"
+  gem "simplecov", "~> 1.3"
 end
