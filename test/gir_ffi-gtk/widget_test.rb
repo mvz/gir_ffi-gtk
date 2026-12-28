@@ -45,7 +45,7 @@ describe Gtk::Widget do
       widget.set_events focus_change_mask: true
       ev = widget.get_events
 
-      _(ev).must_equal focus_change_mask: true
+      _(ev).must_equal({ focus_change_mask: true })
     end
   end
 
@@ -83,7 +83,7 @@ describe Gtk::Widget do
       widget.set_events focus_change_mask: true
       ev = widget.events
 
-      _(ev).must_equal focus_change_mask: true
+      _(ev).must_equal({ focus_change_mask: true })
     end
   end
 
